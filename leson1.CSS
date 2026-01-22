@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+}
+
+.all{
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+}
+button{
+    color: rgb(251, 253, 251);
+    background-color: green;
+    border-radius: 30%;
+    padding: 8px;
+    margin-left: 15%;
+}
+.main{
+    
+}
+.main1{
+    display: flex;
+}
+.main2{
+    justify-items: center;
+
+}
+.main4{
+    display: flex;
+}
+ menu{
+    color: blue;
+    
+}
+.men{
+    display: flex;
+    background-color: rgb(243, 245, 245);
+    border-radius: 5%;
+    padding: 5%;
+    margin-top: 5%;
+}
+.me{
+    margin-top: 20%;
+    margin-right: 5%;
+    text-align: start;
+}
+.main1{
+    margin-left: 40%;
+    margin-top: 5%;
+
+}
+.mi{
+    display: flex;
+    gap: 5px;
+    
+}
+.mo{
+    display: flex;
+    gap: 5%;
+    margin-top: 5%;
+    margin-left: 10%;
+
+}
+.main10{
+    margin-top: 5%;
+    margin-left: 20%;
+    display: flex;
+}
+.mr{
+    margin-top: 10%;
+    margin-left: 2%;
+}
+.main11{
+
+    margin-left: 20%;
+    margin-top: 5%;
+}
+.main12{
+    margin-top: 5%;
+    text-align: center;
+    
+}
